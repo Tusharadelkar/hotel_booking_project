@@ -1,0 +1,5 @@
+,Accuracy,F1-Macro,ROC-AUC,CV-Accuracy (mean)
+Random Forest,0.8416,0.7873,0.8997,0.8413
+Decision Tree,0.8138,0.7595,0.8666,0.8154
+AdaBoost,0.8028,0.7273,0.8569,0.8043
+Logistic Regression,0.7943,0.7146,0.8441,0.7966
